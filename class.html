@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our First Page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    background-image: url('https://i.ytimg.com/vi/r0P0YU5zLvM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDDLsxBTtTkzhAf5uUlZ9puN6U3Ow');
+    height: 80vh;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container h1{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.682);
+    font-size: 42px;
+    padding: 20px;
+    border-radius: 5px;
+}
+.row{
+    display:  flex;    
+    padding: 10px 50px;
+}
+
+.col{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.col img{
+    width: 50%;
+    border-radius: 100%;
+    margin: auto;
+}
+.col p{
+    text-align: justify;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button{
+    width: 150px;
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(43, 125, 226);
+    color: aliceblue;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(8, 51, 91);
+}
+.card{
+    width: 17rem;
+    margin: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+}
+.card img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+.card-body{
+    padding: 10px;
+}
+.container1 iframe{
+    height: 250px;
+    width: 450px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: auto;
+}
+.form-item{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+.form-item label{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.form-item input, .form-item textarea{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.bi-youtube{
+    color: red;
+    font-size: 30px;
+    margin:10px
+}
+.bi-facebook{
+    color: blue;
+    font-size: 30px;
+    margin:10px
+}
+.bi-linkedin{
+    color: rgb(0, 123, 182);
+    font-size: 30px;
+    margin:10px
+}
+#map {
+    margin-top: 20px;
+}
+.col ul{
+    length: 200px;
+    width: 500px;
+    text-emphasis: center;
+    justify-content: center;
+}
+iframe{
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+ul{
+    list-style: none;
+    padding: 5px 0;
+    font-size: 18px;
+}
+i{
+    color: rgb(43, 125, 226);
+    margin-right: 10px;
+    font-size: 22px;
+}
+    </style>
+</head>
+<body>
+    <!--hero section-->
+    <div class="container">
+        <h1>Welcome to the Page</h1>
+    </div>
+    <!--about section-->
+    <div class="row">
+        <div class="col">
+            <img src="https://www.shutterstock.com/shutterstock/videos/3729166683/thumb/1.jpg?ip=x480" alt="logo">
+        </div>
+        <div class="col">
+            <h1>About Us</h1>
+            <p>Dehradun is located in the Himalayan mountain ranges in India's Uttarakhand state, nestled in the Doon Valley between the Shivalik and Lesser Himalayan ranges.</p>
+            <button>Learn More</button>
+        </div>
+    </div>
+    <!--services-->
+    <h1 style="text-align: center; padding: 30px;">Our Services</h1>
+    <div class="row">
+        <div class="card">
+            <img src="https://dehraduntourism.co.in/images/places-to-visit/header/places-to-visit-in-dehradun-header-dehradun-tourism.jpg.jpg" alt="logo">
+            <div class="card-body">
+                <h3>Places to Visit</h3>
+                <p>Dehradun, the capital city of Uttarakhand, is renowned for its pleasant temperature and lovely landscapes. It is located at the foothills of the Himalayas. Blessed with majestic hills and picturesque valleys, Dehradun is one of the most sought-after tourist destinations in India.</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJnwAU5q7c09hX_RWE_Ea-Xmv0mHn1-EbgWw&s" alt="logo">
+            <div class="card-body">
+                <h3>Places to Visit</h3>
+                <p>Dehradun, the capital city of Uttarakhand, is renowned for its pleasant temperature and lovely landscapes. It is located at the foothills of the Himalayas. Blessed with majestic hills and picturesque valleys, Dehradun is one of the most sought-after tourist destinations in India.</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://www.holidify.com/images/cmsuploads/compressed/DEHRADUN_20220325173316.jpg" alt="logo">
+            <div class="card-body">
+                <h3>Places to Visit</h3>
+                <p>Dehradun, the capital city of Uttarakhand, is renowned for its pleasant temperature and lovely landscapes. It is located at the foothills of the Himalayas. Blessed with majestic hills and picturesque valleys, Dehradun is one of the most sought-after tourist destinations in India.</p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://www.holidify.com/images/cmsuploads/compressed/shutterstock_1083625328_20191009122346.png" alt="logo">
+            <div class="card-body">
+                <h3>Places to Visit</h3>
+                <p>Dehradun, the capital city of Uttarakhand, is renowned for its pleasant temperature and lovely landscapes. It is located at the foothills of the Himalayas. Blessed with majestic hills and picturesque valleys, Dehradun is one of the most sought-after tourist destinations in India.</p>
+                <button>Know More</button>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <div class="row">
+            <div class="col">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/lzZBgRatLzk?si=aQTo6XB6d3p0kLKU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="col">
+                <h1>TO KNOW</h1>
+                <ul><i class="bi bi-arrow-return-right"></i>Many Dehradun residents who buy a new car bring it here to ask for the deity's blessings.</ul>
+                <ul><i class="bi bi-arrow-return-right"></i>Many Dehradun residents who buy a new car bring it here to ask for the deity's blessings.</ul>
+                <ul><i class="bi bi-arrow-return-right"></i>Many Dehradun residents who buy a new car bring it here to ask for the deity's blessings.</ul>
+                <ul><i class="bi bi-arrow-return-right"></i>Many Dehradun residents who buy a new car bring it here to ask for the deity's blessings.</ul>
+                <ul><i class="bi bi-arrow-return-right"></i>Many Dehradun residents who buy a new car bring it here to ask for the deity's blessings.</ul>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+       <div class="col">
+        <form>
+            <label for="name">ENTER NAME</label>
+            <input type="text" placeholder="ENTER NAME"><br>
+            <label for="email">ENTER EMAIL</label>
+            <input type="email" placeholder="ENTER EMAIL"><br>
+            <label for="city">ENTER CITY</label>
+            <input type="text" placeholder="ENTER YOUR CITY"><br>
+        </form> 
+        <button type="submit">Submit</button>
+       </div>
+       <div class="container1">
+        <h1>OUR DETAILS</h1>
+        <ul>
+            CONTACT NUMBER:1234567890
+        </ul>
+        <ul>
+            EMAIL:dehradun@tourist.com
+        </ul>
+        <ul><i class="bi bi-clock-fill"></i>Mon - Fri: 9:00 AM - 6:00 PM</ul>
+        <ul><i class="bi bi-facebook"></i><i class="bi bi-youtube"></i><i class="bi bi-linkedin"></i></ul>
+        <ul>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d220409.6832235383!2d77.85232418505264!3d30.325325143216006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390929c356c888af%3A0x4c3562c032518799!2sDehradun%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1757321115226!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </ul>
+       </div>
+    </div>
+</body>
+</html> 
